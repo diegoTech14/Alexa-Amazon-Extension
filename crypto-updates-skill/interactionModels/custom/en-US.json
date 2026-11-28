@@ -1,0 +1,40 @@
+{
+  "interactionModel": {
+    "languageModel": {
+      "intents": [
+        {
+          "name": "AMAZON.CancelIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.HelpIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.StopIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.FallbackIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.NavigateHomeIntent",
+          "samples": []
+        },
+        {
+          "slots": [],
+          "name": "CryptoUpdatesIntent",
+          "samples": [
+            "give me my updates",
+            "my crypto prices",
+            "how is my portfolio",
+            "prices"
+          ]
+        }
+      ],
+      "types": [],
+      "invocationName": "crypto updates"
+    }
+  }
+}
