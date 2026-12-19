@@ -1,0 +1,40 @@
+{
+  "interactionModel": {
+    "languageModel": {
+      "intents": [
+        {
+          "name": "AMAZON.CancelIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.HelpIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.StopIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.FallbackIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.NavigateHomeIntent",
+          "samples": []
+        },
+        {
+          "slots": [],
+          "name": "OpenPRsIntent",
+          "samples": [
+            "what is open",
+            "which pull requests are open",
+            "list open pull requests",
+            "give me the open p. r. s."
+          ]
+        }
+      ],
+      "types": [],
+      "invocationName": "pull requests"
+    }
+  }
+}
